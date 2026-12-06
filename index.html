@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Education: the key to success?</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a development-agency atlas page, calm and factual
+   IDEA: the A2 poster, opened up so every country can be questioned
+   PICTURE: the bivariate Leaflet map of Africa, with Asia and Europe one click away
+   COLOUR and TYPE: SDG 4 red #C5192D band, SDG 8 burgundy #A21942 accent, Oswald + Roboto
+   LAYOUT: red title band, controls, map with side panel, scatter, sources */
+:root{color-scheme:light dark;--bg:light-dark(#FAF8F5,#161414);--ink:light-dark(#2B2B2B,#ECE9E4);--mute:light-dark(#5E5E5E,#ABA7A0);--line:light-dark(#D3D1C7,#3A3634);--card:light-dark(#FFFFFF,#211E1C);--sea:light-dark(#F2F0EC,#1C1A19);--land:light-dark(#E3E0DA,#34302D);--red:#C5192D;--bur:#A21942}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Roboto,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Oswald,'Arial Narrow',sans-serif;font-weight:500;margin:0;line-height:1.08;text-wrap:balance}
+.band{padding:clamp(22px,3.5vw,48px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--red);color:#fff}
+.top .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:flex-end;justify-content:space-between}
+.top h1{font-size:clamp(34px,5vw,52px)}
+.top p{margin:8px 0 0;font-size:17px;max-width:640px}
+.tags{display:flex;gap:8px;margin-bottom:12px}.tags span{font:500 14px Oswald,sans-serif;letter-spacing:.05em;padding:3px 10px}
+.stats{display:flex;gap:32px}.stats b{display:block;font:500 clamp(34px,4vw,48px)/1 Oswald,sans-serif}.stats span{font-size:14px}
+</style>
+<header class="top band">
+<div class="wrap">
+<div>
+<div class="tags"><span style="background:#fff;color:var(--red)">SDG 4.1.2</span><span style="background:var(--bur)">SDG 8.6.1</span></div>
+<h1>Education: the key to success?</h1>
+<p>Worldwide, more young people finishing school goes with fewer left out of work. In Africa, school completion is rising faster than jobs.</p>
+</div>
+<div class="stats"><div><b>305M</b><span>young Africans, 15–24</span></div><div><b>≈70M</b><span>of them NEET (estimate)</span></div></div>
+</div>
+</header>
+
+<style>
+.ctl{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;margin-bottom:14px}
+.seg{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.seg>span{font-size:14px;color:var(--mute);margin-right:4px}
+.seg button{font:500 15px Roboto,sans-serif;min-height:44px;padding:0 16px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.seg button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.main{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:20px}
+@media(max-width:860px){.main{grid-template-columns:minmax(0,1fr)}}
+#map{height:clamp(420px,68vh,680px);background:var(--sea);border:1.5px solid var(--line)}
+.leaflet-container{font:14px Roboto,sans-serif;background:var(--sea)}
+.leaflet-tooltip{font:14px/1.4 Roboto,sans-serif;border-radius:0}
+.side{display:flex;flex-direction:column;gap:16px}
+.box{background:var(--card);border:1.5px solid var(--line);padding:16px 18px}
+.box h3{font-size:22px;margin-bottom:8px}
+.lg{display:flex;gap:12px;align-items:flex-end}
+.grid3{display:grid;grid-template-columns:repeat(3,30px);gap:2px}.grid3 i{height:30px}
+.ramp{display:flex;gap:2px}.ramp div{flex:1;font-size:13px;color:var(--mute)}.ramp i{display:block;height:14px;margin-bottom:3px}
+.keys{font-size:14px;line-height:1.6}.keys i{display:inline-block;width:12px;height:12px;margin-right:6px;vertical-align:-1px}
+dl{display:grid;grid-template-columns:auto auto;gap:4px 12px;margin:0;font-size:15px}dt{color:var(--mute)}dd{margin:0;text-align:right;white-space:nowrap}
+.note{font-size:13px;color:var(--mute);margin:8px 0 0}
+</style>
+<section class="band" aria-label="Interactive map">
+<div class="wrap">
+<div class="ctl">
+<div class="seg" role="group" aria-label="Region"><span>Region</span>
+<button id="r-africa" data-r="africa">Africa</button><button id="r-asia" data-r="asia">Asia</button><button id="r-europe" data-r="europe">Europe</button></div>
+<div class="seg" role="group" aria-label="Measure"><span>Show</span>
+<button id="m-biv" data-m="biv">School and work combined</button><button id="m-c" data-m="c">School completion</button><button id="m-neet" data-m="neet">NEET rate</button></div>
+</div>
+<div class="main">
+<div id="map" role="region" aria-label="Map of countries coloured by the selected measure"></div>
+<aside class="side">
+<div class="box"><h3 id="lg-t">How to read the map</h3><div id="lg"></div></div>
+<div class="box" aria-live="polite"><h3 id="ct">Pick a country</h3><div id="cd"><p class="note" style="margin:0">Hover over or tap a country to see its figures.</p></div></div>
+<div class="box"><h3 id="rt">Region summary</h3><dl id="rs"></dl><p class="note">Median of countries with data, 2025. r = correlation between completion and NEET.</p></div>
+</aside>
+</div>
+</div>
+</section>
+
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:28px;align-items:start}
+@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
+.fig{position:relative;min-height:360px}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.two p{color:var(--mute);margin:8px 0 0;max-width:62ch}
+.dots{display:flex;flex-wrap:wrap;gap:14px;font-size:14px;margin:10px 0}.dots i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+</style>
+<section class="band" style="border-top:1.5px solid var(--line)" aria-label="Worldwide comparison">
+<div class="wrap two">
+<div>
+<h2 style="font-size:clamp(28px,3.4vw,38px)">Worldwide, school means work. Africa sits apart.</h2>
+<div class="dots"><span><i style="background:var(--bur)"></i>Africa</span><span><i style="background:#3B7F96"></i>Asia</span><span><i style="background:var(--ink)"></i>Europe</span><span><i style="background:var(--land)"></i>Rest of world</span></div>
+<div class="fig" id="sc"></div>
+</div>
+<div>
+<h3 style="font-size:24px">What the map shows</h3>
+<p>Across 157 countries, higher upper secondary completion goes with lower NEET rates (r = −0.50). In Africa the link runs the other way (r = +0.17): Southern Africa finishes school but leaves many young people waiting, while much of East Africa and the Sahel has low completion but low NEET, because most young people work, often informally or on farms.</p>
+<p>Education is necessary, but it pays off only where jobs follow. Kenya, Mauritius and Nigeria are bright spots that combine high completion with low NEET.</p>
+<p><b style="color:var(--ink)">NEET</b>: share of 15–24-year-olds not in employment, education or training (SDG 8.6.1). <b style="color:var(--ink)">Completion</b>: share of young people 3–5 years above graduation age who finished upper secondary (SDG 4.1.2).</p>
+</div>
+</div>
+</section>
+
+<footer class="band" style="font-size:14px;color:var(--mute);border-top:1.5px solid var(--line)">
+<div class="wrap">
+<p style="margin:0">Sources: UNESCO UIS modelled completion rates (via Our World in Data); ILO modelled NEET estimates (World Bank WDI); UN World Population Prospects 2024. All figures 2025, modelled; youth counts are estimates. Boundaries: Natural Earth via world-atlas. Map: Leaflet (open source). The web map uses Web Mercator; the printed poster uses equal-area projections.</p>
+</div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="countries.js"></script>
+<script>
+{
+const BIV=[['#e8e8e8','#e4acac','#c85a5a'],['#b0d5df','#ad9ea5','#985356'],['#64acbe','#627f8c','#574249']];
+const CR=['#FBE8EA','#F2B5BC','#E0707D','#C5192D','#8E1220'],CB=[10,20,30,45];
+const NR=['#E8F1F5','#B0D5DF','#64ACBE','#3B7F96','#1F5468'],NB=[15,22,30,38];
+const ND='#CFCCC6';
+const t3=(v,a,b)=>v<=a?0:v<=b?1:2, cls=(v,b)=>b.filter(x=>v>=x).length;
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=v=>v==null?'No data':v.toFixed(1)+'%';
+const css=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const VIEW={africa:[[-36,-20],[38,55]],asia:[[-11,25],[56,147]],europe:[[34,-12],[71,42]]};
+const NAME={africa:'Africa',asia:'Asia',europe:'Europe'};
+let region='africa',measure='biv',selected=null;
+
+function fill(p){
+  if(p.reg!==region) return css('--land');
+  if(measure==='c') return p.c==null?ND:CR[cls(p.c,CB)];
+  if(measure==='neet') return p.neet==null?ND:NR[cls(p.neet,NB)];
+  if(p.c==null||p.neet==null) return ND;
+  return BIV[t3(p.neet,22.17,30.5)][t3(p.c,16.07,30.8)];
+}
+function style(f){
+  const p=f.properties, focus=p.reg===region, sel=selected&&p.iso===selected;
+  return {fillColor:fill(p),fillOpacity:1,color:sel?css('--ink'):focus&&p.ce&&region==='europe'?'#2B2B2B':css('--bg'),weight:sel?2.5:focus&&p.ce&&region==='europe'?1.6:0.8};
+}
+function story(p){
+  if(p.c==null||p.neet==null) return 'Not enough data to classify.';
+  const e=t3(p.c,16.07,30.8), n=t3(p.neet,22.17,30.5);
+  if(e===2&&n===2) return 'Educated but waiting: many finish school, many are NEET.';
+  if(e===2&&n===0) return 'Educated and working: school leads to work.';
+  if(e===0&&n===2) return 'Left behind: low completion and high NEET.';
+  if(e===0&&n===0) return 'Working, not studying: few finish school, most young people work.';
+  return 'In between on school and work.';
+}
+
+const map=L.map('map',{zoomSnap:0.25,minZoom:1.5,maxZoom:7,attributionControl:true,worldCopyJump:false});
+map.attributionControl.setPrefix('<a href="https://leafletjs.com">Leaflet</a>').addAttribution('Natural Earth · UNESCO UIS · ILO · UN WPP');
+const startR=VIEW[location.hash.slice(1)]?location.hash.slice(1):'africa';
+map.fitBounds(VIEW[startR]);
+const layer=L.geoJSON(window.COUNTRIES,{style,onEachFeature:(f,l)=>{
+  const p=f.properties;
+  if(p.reg==='other') return;
+  l.bindTooltip(()=>`<b>${esc(p.name)}</b><br>Completion: ${fmt(p.c)}<br>NEET: ${fmt(p.neet)}`,{sticky:true});
+  l.on('mouseover',()=>{if(p.reg===region){show(p);l.setStyle({weight:2.5,color:css('--ink')});l.bringToFront();}});
+  l.on('mouseout',()=>layer.resetStyle(l));
+  l.on('click',()=>{if(p.reg!==region) return setRegion(p.reg,p.iso);selected=p.iso;layer.setStyle(style);show(p);drawScatter();});
+}}).addTo(map);
+
+function show(p){
+  document.getElementById('ct').textContent=p.name;
+  let h=`<dl><dt>Upper secondary completion</dt><dd>${fmt(p.c)}</dd><dt>NEET rate (15–24)</dt><dd>${fmt(p.neet)}</dd>`;
+  if(p.youth) h+=`<dt>Young people, 15–24</dt><dd>${(p.youth/1e6).toFixed(1)}M</dd>`;
+  if(p.cnt) h+=`<dt>NEET youth (est.)</dt><dd>${(p.cnt/1e6).toFixed(2)}M</dd>`;
+  h+=`</dl><p class="note" style="color:var(--ink)">${esc(story(p))}</p>`;
+  document.getElementById('cd').innerHTML=h;
+}
+function legend(){
+  const t=document.getElementById('lg-t'),g=document.getElementById('lg');
+  if(measure==='biv'){t.textContent='School and work combined';
+    g.innerHTML=`<div class="lg"><div><div class="grid3">${BIV.slice().reverse().map(r=>r.map(c=>`<i style="background:${c}"></i>`).join('')).join('')}</div><div class="note" style="margin-top:4px">Completion →<br>NEET ↑</div></div>
+    <div class="keys"><div><i style="background:#574249"></i>Educated but waiting</div><div><i style="background:#c85a5a"></i>Educated and working</div><div><i style="background:#64acbe"></i>Left behind</div><div><i style="background:#e8e8e8;outline:1px solid #B4B2A9"></i>Working, not studying</div><div><i style="background:${ND}"></i>No data</div></div></div>`;}
+  else{const c=measure==='c'?CR:NR,l=measure==='c'?['<10%','10–20','20–30','30–45','45%+']:['<15%','15–22','22–30','30–38','38%+'];
+    t.textContent=measure==='c'?'Upper secondary completion':'NEET rate, ages 15–24';
+    g.innerHTML=`<div class="ramp">${c.map((x,i)=>`<div><i style="background:${x}"></i>${l[i]}</div>`).join('')}</div><p class="note">Darker = ${measure==='c'?'more young people finish school':'more young people left out'}. Grey = no data.</p>`;}
+}
+const med=a=>{a=a.slice().sort((x,y)=>x-y);const m=a.length>>1;return a.length%2?a[m]:(a[m-1]+a[m])/2};
+function corr(x,y){const n=x.length,mx=x.reduce((a,b)=>a+b)/n,my=y.reduce((a,b)=>a+b)/n;let s=0,sx=0,sy=0;for(let i=0;i<n;i++){s+=(x[i]-mx)*(y[i]-my);sx+=(x[i]-mx)**2;sy+=(y[i]-my)**2}return s/Math.sqrt(sx*sy)}
+function summary(){
+  const ps=window.COUNTRIES.features.map(f=>f.properties).filter(p=>p.reg===region&&p.c!=null&&p.neet!=null);
+  document.getElementById('rt').textContent=NAME[region]+' summary';
+  document.getElementById('rs').innerHTML=`<dt>Countries with data</dt><dd>${ps.length}</dd><dt>Median completion</dt><dd>${med(ps.map(p=>p.c)).toFixed(0)}%</dd><dt>Median NEET</dt><dd>${med(ps.map(p=>p.neet)).toFixed(0)}%</dd><dt>r (completion vs NEET)</dt><dd>${corr(ps.map(p=>p.c),ps.map(p=>p.neet)).toFixed(2)}</dd>`;
+}
+function setRegion(r,iso){
+  region=r;selected=iso||null;
+  document.querySelectorAll('[data-r]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.r===r));
+  layer.setStyle(style);map.flyToBounds(VIEW[r],{duration:matchMedia('(prefers-reduced-motion: reduce)').matches?0:0.8,padding:[10,10]});
+  summary();drawScatter();
+  if(iso){const f=window.COUNTRIES.features.find(f=>f.properties.iso===iso);if(f)show(f.properties)}
+  if(location.hash!=='#'+r) history.replaceState(null,'','#'+r);
+}
+function setMeasure(m){measure=m;document.querySelectorAll('[data-m]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===m));layer.setStyle(style);legend();}
+document.querySelectorAll('[data-r]').forEach(b=>b.addEventListener('click',()=>setRegion(b.dataset.r)));
+document.querySelectorAll('[data-m]').forEach(b=>b.addEventListener('click',()=>setMeasure(b.dataset.m)));
+
+const NAMES={};window.COUNTRIES.features.forEach(f=>{if(f.properties.iso)NAMES[f.properties.iso]=f.properties.name});
+const sc=document.getElementById('sc');const svgNS='http://www.w3.org/2000/svg';
+function drawScatter(){
+  const W=sc.clientWidth,H=sc.clientHeight;if(!W) return;const small=W<520;
+  const ml=small?34:44,mb=34,mt=10,mr=10,pw=W-ml-mr,ph=H-mb-mt;
+  const X=c=>ml+c/100*pw,Y=n=>mt+ph-(n/58)*ph;
+  const col={africa:css('--bur'),asia:'#3B7F96',europe:css('--ink'),other:css('--land')};
+  let s=`<svg xmlns="${svgNS}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Scatter of 157 countries: upper secondary completion against NEET rate">`;
+  for(const v of [0,20,40]) s+=`<line x1="${ml}" x2="${W-mr}" y1="${Y(v)}" y2="${Y(v)}" stroke="${css('--line')}"/><text x="${ml-6}" y="${Y(v)+4}" font-size="13" text-anchor="end" fill="${css('--mute')}">${v}%</text>`;
+  for(const v of (small?[0,100]:[0,25,50,75,100])) s+=`<text x="${X(v)}" y="${H-14}" font-size="13" text-anchor="middle" fill="${css('--mute')}">${v}%</text>`;
+  const order=['other','europe','asia','africa'],pts=window.SCATTER.slice().sort((a,b)=>order.indexOf(a[3])-order.indexOf(b[3]));
+  for(const [iso,c,n,g] of pts){const on=g===region,sel=iso===selected;
+    s+=`<circle cx="${X(c).toFixed(1)}" cy="${Y(n).toFixed(1)}" r="${sel?8:on?5.5:4}" fill="${col[g]}" fill-opacity="${g==='other'?0.9:on?1:0.55}" stroke="${sel?css('--red'):css('--bg')}" stroke-width="${sel?3:1}"><title>${esc(NAMES[iso]||iso)}: completion ${c}%, NEET ${n}%</title></circle>`;}
+  s+=`<text x="${W-mr}" y="${H-1}" font-size="13" text-anchor="end" fill="${css('--ink')}">Upper secondary completion →</text><text x="${ml+6}" y="${mt+14}" font-size="13" fill="${css('--ink')}">NEET rate ↑</text></svg>`;
+  sc.innerHTML=s;
+}
+const ro=new ResizeObserver(drawScatter);ro.observe(sc);
+setMeasure('biv');setRegion(startR);
+addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(VIEW[h]&&h!==region)setRegion(h)});
+}
+</script>
+</body>
+</html>
