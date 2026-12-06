@@ -8,17 +8,6 @@ An open-source web map (Leaflet 1.9.4) that goes with the A2 poster. It shows up
 - `qr/`: QR codes linking to the published map (SVG for print, PNG in dark and white).
 - `make_qr.py`: makes a new QR code if you host the map somewhere else.
 
-## Open it
-- On your computer: double-click `index.html` (needs internet for Leaflet and the fonts).
-- Online now: https://claude.ai/artifact/RcEpTueeX5kHM3pcQ3uVHB (the QR code points here). It's private until you share it from its page: open the link, choose Share, and make it viewable by anyone with the link, or poster viewers won't be able to open it.
-
-## Host it yourself for free (GitHub Pages)
-1. Create a free GitHub account and a new public repository, e.g. `education-map`.
-2. Upload `index.html` and `countries.js` (Add file → Upload files).
-3. Settings → Pages → Branch: `main`, folder `/ (root)` → Save.
-4. After a minute the map is live at `https://YOUR-NAME.github.io/education-map/`.
-5. Make a QR code for that address: `python make_qr.py https://YOUR-NAME.github.io/education-map/`
-
 ## Features
 - Region buttons (Africa, Asia, Europe) zoom the map; links like `index.html#asia` open a region directly.
 - Three views: combined (bivariate), completion, NEET. The legend changes with each.
@@ -28,10 +17,6 @@ An open-source web map (Leaflet 1.9.4) that goes with the A2 poster. It shows up
 - Central European countries (AT, CH, CZ, DE, HU, PL, SI, SK) have a darker outline in the Europe view.
 - Works on phones, and in light and dark mode.
 
-## Optional: add a background basemap
-The page draws only the country shapes, so it works anywhere without map tiles. If you host it yourself and want a basemap, add this line after the line in `index.html` that creates the map (`const map = L.map(...)`):
-
-    L.tileLayer('https://{s}.basemaps.cartocdn.com/light_nolabels/{z}/{x}/{y}{r}.png',{attribution:'© OpenStreetMap © CARTO'}).addTo(map);
 
 ## Data
 UNESCO UIS modelled completion rates (via Our World in Data); ILO modelled NEET estimates (World Bank WDI); UN World Population Prospects 2024. All values for 2025. Classes match the poster: completion 10/20/30/45%, NEET 15/22/30/38%, bivariate breaks 16% and 31% (completion), 22% and 30.5% (NEET).
