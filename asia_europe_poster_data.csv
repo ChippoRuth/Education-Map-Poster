@@ -1,0 +1,99 @@
+country,iso3,continent,wb_region,neet_pct,neet_pct_year,neet_status,upsec_completion_pct,upsec_completion_pct_year,upsec_completion_status,youth_literacy_pct,youth_literacy_pct_year,youth_literacy_status,youth_literacy_gpi,youth_literacy_gpi_year,youth_literacy_gpi_status
+Afghanistan,AFG,Asia,Middle East & North Africa,55.7,2025,recent,36.3,2025,recent,62.7,2022,recent,0.54,2022,recent
+Armenia,ARM,Asia,Europe & Central Asia,20.4,2025,recent,94.4,2025,recent,99.9,2023,recent,1.0,2023,recent
+Azerbaijan,AZE,Asia,Europe & Central Asia,3.3,2025,recent,95.9,2025,recent,99.9,2023,recent,1.0,2023,recent
+Bahrain,BHR,Asia,Middle East & North Africa,10.3,2025,recent,,,no data,99.5,2024,recent,1.0,2024,recent
+Bangladesh,BGD,Asia,South Asia,15.6,2025,recent,38.9,2025,recent,93.4,2022,recent,1.02,2022,recent
+Bhutan,BTN,Asia,South Asia,20.1,2025,recent,76.8,2025,recent,97.7,2022,recent,0.99,2022,recent
+Brunei Darussalam,BRN,Asia,East Asia & Pacific,16.7,2025,recent,,,no data,99.4,2011,old (before 2015),1.0,2011,old (before 2015)
+Cambodia,KHM,Asia,East Asia & Pacific,11.0,2025,recent,25.6,2025,recent,96.6,2023,recent,1.01,2023,recent
+China,CHN,Asia,East Asia & Pacific,11.2,2025,recent,89.8,2025,recent,99.8,2020,recent,1.0,2020,recent
+Cyprus,CYP,Asia,Europe & Central Asia,10.7,2025,recent,93.3,2025,recent,99.8,2011,old (before 2015),1.0,2011,old (before 2015)
+Georgia,GEO,Asia,Europe & Central Asia,24.0,2025,recent,92.5,2025,recent,99.7,2024,recent,1.0,2024,recent
+"Hong Kong SAR, China",HKG,Asia,East Asia & Pacific,5.7,2025,recent,,,no data,,,no data,,,no data
+India,IND,Asia,South Asia,24.3,2025,recent,65.0,2025,recent,97.3,2024,recent,0.99,2024,recent
+Indonesia,IDN,Asia,East Asia & Pacific,21.5,2025,recent,72.8,2025,recent,93.8,2022,recent,1.02,2022,recent
+"Iran, Islamic Rep.",IRN,Asia,Middle East & North Africa,26.0,2025,recent,75.5,2025,recent,98.7,2023,recent,1.0,2023,recent
+Iraq,IRQ,Asia,Middle East & North Africa,36.9,2025,recent,57.2,2025,recent,92.4,2021,recent,0.97,2021,recent
+Israel,ISR,Asia,Middle East & North Africa,15.3,2025,recent,93.2,2025,recent,98.6,1983,old (before 2015),0.99,1983,old (before 2015)
+Japan,JPN,Asia,East Asia & Pacific,3.1,2025,recent,,,no data,,,no data,,,no data
+Jordan,JOR,Asia,Middle East & North Africa,30.6,2025,recent,70.1,2025,recent,98.7,2024,recent,1.0,2024,recent
+Kazakhstan,KAZ,Asia,Europe & Central Asia,7.8,2025,recent,97.9,2025,recent,99.8,2009,old (before 2015),1.0,2009,old (before 2015)
+"Korea, Dem. People's Rep.",PRK,Asia,East Asia & Pacific,9.4,2025,recent,,,no data,100.0,2008,old (before 2015),1.0,2008,old (before 2015)
+"Korea, Rep.",KOR,Asia,East Asia & Pacific,11.0,2025,recent,99.3,2025,recent,99.9,2008,old (before 2015),1.0,2008,old (before 2015)
+Kuwait,KWT,Asia,Middle East & North Africa,15.6,2025,recent,,,no data,99.3,2020,recent,1.0,2020,recent
+Kyrgyz Republic,KGZ,Asia,Europe & Central Asia,19.5,2025,recent,93.4,2025,recent,99.8,2009,old (before 2015),1.0,2009,old (before 2015)
+Lao PDR,LAO,Asia,East Asia & Pacific,22.6,2025,recent,36.4,2025,recent,90.4,2023,recent,0.96,2023,recent
+Lebanon,LBN,Asia,Middle East & North Africa,23.8,2023,recent,,,no data,96.7,2019,recent,0.97,2019,recent
+"Macao SAR, China",MAC,Asia,East Asia & Pacific,3.7,2025,recent,,,no data,99.8,2016,recent,1.0,2016,recent
+Malaysia,MYS,Asia,East Asia & Pacific,10.3,2025,recent,63.3,2025,recent,98.8,2022,recent,0.99,2022,recent
+Maldives,MDV,Asia,South Asia,24.3,2025,recent,40.5,2025,recent,98.7,2019,recent,1.0,2019,recent
+Mongolia,MNG,Asia,East Asia & Pacific,14.8,2025,recent,90.3,2025,recent,99.3,2024,recent,0.99,2024,recent
+Myanmar,MMR,Asia,East Asia & Pacific,16.3,2025,recent,24.4,2025,recent,96.4,2020,recent,1.0,2020,recent
+Nepal,NPL,Asia,South Asia,30.7,2025,recent,42.5,2025,recent,94.2,2019,recent,0.95,2019,recent
+Oman,OMN,Asia,Middle East & North Africa,25.6,2025,recent,,,no data,99.7,2022,recent,1.0,2022,recent
+Pakistan,PAK,Asia,Middle East & North Africa,34.4,2025,recent,39.0,2025,recent,73.1,2021,recent,0.84,2021,recent
+Philippines,PHL,Asia,East Asia & Pacific,12.7,2025,recent,73.5,2025,recent,99.8,2022,recent,1.0,2022,recent
+Qatar,QAT,Asia,Middle East & North Africa,5.6,2025,recent,92.1,2025,recent,98.7,2014,old (before 2015),1.01,2014,old (before 2015)
+Saudi Arabia,SAU,Asia,Middle East & North Africa,16.2,2025,recent,,,no data,99.9,2024,recent,1.0,2024,recent
+Singapore,SGP,Asia,East Asia & Pacific,6.0,2025,recent,,,no data,99.9,2021,recent,1.0,2021,recent
+Sri Lanka,LKA,Asia,South Asia,17.4,2025,recent,,,no data,98.9,2024,recent,1.0,2024,recent
+Syrian Arab Republic,SYR,Asia,Middle East & North Africa,34.4,2025,recent,36.8,2025,recent,98.4,2021,recent,1.0,2021,recent
+Tajikistan,TJK,Asia,Europe & Central Asia,39.6,2025,recent,85.2,2025,recent,98.8,2017,recent,0.98,2017,recent
+Thailand,THA,Asia,East Asia & Pacific,12.9,2025,recent,72.7,2025,recent,98.2,2022,recent,1.0,2022,recent
+Timor-Leste,TLS,Asia,East Asia & Pacific,29.0,2025,recent,56.7,2025,recent,86.1,2022,recent,0.99,2022,recent
+Turkiye,TUR,Asia,Europe & Central Asia,23.1,2025,recent,78.1,2025,recent,92.2,2022,recent,0.99,2022,recent
+Turkmenistan,TKM,Asia,Europe & Central Asia,17.0,2025,recent,95.4,2025,recent,99.9,2022,recent,1.0,2022,recent
+United Arab Emirates,ARE,Asia,Middle East & North Africa,9.0,2025,recent,,,no data,99.6,2024,recent,1.0,2024,recent
+Uzbekistan,UZB,Asia,Europe & Central Asia,13.7,2025,recent,99.0,2025,recent,100.0,2022,recent,1.0,2022,recent
+Viet Nam,VNM,Asia,East Asia & Pacific,10.9,2025,recent,52.0,2025,recent,99.1,2022,recent,1.0,2022,recent
+West Bank and Gaza,PSE,Asia,Middle East & North Africa,25.4,2022,recent,76.1,2025,recent,99.4,2024,recent,0.99,2024,recent
+"Yemen, Rep.",YEM,Asia,Middle East & North Africa,46.0,2025,recent,39.9,2025,recent,60.2,1994,old (before 2015),1.19,2023,recent
+Albania,ALB,Europe,Europe & Central Asia,23.4,2025,recent,88.9,2025,recent,99.1,2023,recent,1.0,2023,recent
+Andorra,AND,Europe,Europe & Central Asia,,,no data,,,no data,,,no data,,,no data
+Austria,AUT,Europe,Europe & Central Asia,13.1,2025,recent,86.1,2025,recent,,,no data,,,no data
+Belarus,BLR,Europe,Europe & Central Asia,6.2,2025,recent,94.6,2025,recent,99.9,2019,recent,1.0,2019,recent
+Belgium,BEL,Europe,Europe & Central Asia,7.4,2025,recent,86.3,2025,recent,,,no data,,,no data
+Bosnia and Herzegovina,BIH,Europe,Europe & Central Asia,16.2,2025,recent,66.5,2025,recent,99.7,2013,old (before 2015),1.0,2013,old (before 2015)
+Bulgaria,BGR,Europe,Europe & Central Asia,10.6,2025,recent,87.2,2025,recent,97.9,2011,old (before 2015),1.0,2011,old (before 2015)
+Channel Islands,CHI,Europe,Europe & Central Asia,8.1,2025,recent,,,no data,,,no data,,,no data
+Croatia,HRV,Europe,Europe & Central Asia,8.1,2025,recent,98.2,2025,recent,99.7,2001,old (before 2015),1.0,2001,old (before 2015)
+Czechia,CZE,Europe,Europe & Central Asia,4.7,2025,recent,90.4,2025,recent,,,no data,,,no data
+Denmark,DNK,Europe,Europe & Central Asia,6.9,2025,recent,76.7,2025,recent,,,no data,,,no data
+Estonia,EST,Europe,Europe & Central Asia,10.3,2025,recent,85.9,2025,recent,99.9,2011,old (before 2015),1.0,2011,old (before 2015)
+Faroe Islands,FRO,Europe,Europe & Central Asia,,,no data,,,no data,,,no data,,,no data
+Finland,FIN,Europe,Europe & Central Asia,8.2,2025,recent,89.8,2025,recent,,,no data,,,no data
+France,FRA,Europe,Europe & Central Asia,12.6,2025,recent,87.6,2025,recent,,,no data,,,no data
+Germany,DEU,Europe,Europe & Central Asia,7.5,2025,recent,81.0,2025,recent,,,no data,,,no data
+Gibraltar,GIB,Europe,Europe & Central Asia,,,no data,,,no data,,,no data,,,no data
+Greece,GRC,Europe,Europe & Central Asia,10.4,2025,recent,95.2,2025,recent,99.5,2009,old (before 2015),1.0,2009,old (before 2015)
+Hungary,HUN,Europe,Europe & Central Asia,10.0,2025,recent,86.3,2025,recent,99.4,1980,old (before 2015),1.0,1980,old (before 2015)
+Iceland,ISL,Europe,Europe & Central Asia,4.0,2025,recent,66.4,2025,recent,,,no data,,,no data
+Ireland,IRL,Europe,Europe & Central Asia,5.8,2025,recent,95.1,2025,recent,,,no data,,,no data
+Isle of Man,IMN,Europe,Europe & Central Asia,,,no data,,,no data,,,no data,,,no data
+Italy,ITA,Europe,Europe & Central Asia,12.1,2025,recent,87.5,2025,recent,99.9,2019,recent,1.0,2019,recent
+Kosovo,XKX,Europe,Europe & Central Asia,,,no data,,,no data,,,no data,,,no data
+Latvia,LVA,Europe,Europe & Central Asia,9.0,2025,recent,87.5,2025,recent,99.8,2011,old (before 2015),1.0,2011,old (before 2015)
+Liechtenstein,LIE,Europe,Europe & Central Asia,,,no data,,,no data,,,no data,,,no data
+Lithuania,LTU,Europe,Europe & Central Asia,14.8,2025,recent,92.3,2025,recent,99.9,2011,old (before 2015),1.0,2011,old (before 2015)
+Luxembourg,LUX,Europe,Europe & Central Asia,9.4,2025,recent,81.7,2025,recent,,,no data,,,no data
+Malta,MLT,Europe,Middle East & North Africa,7.7,2025,recent,84.0,2025,recent,98.9,2011,old (before 2015),1.01,2011,old (before 2015)
+Moldova,MDA,Europe,Europe & Central Asia,11.6,2025,recent,92.8,2025,recent,99.8,2014,old (before 2015),1.0,2014,old (before 2015)
+Monaco,MCO,Europe,Europe & Central Asia,,,no data,,,no data,,,no data,,,no data
+Montenegro,MNE,Europe,Europe & Central Asia,17.6,2025,recent,89.0,2025,recent,97.4,2018,recent,1.03,2018,recent
+Netherlands,NLD,Europe,Europe & Central Asia,3.6,2025,recent,80.0,2025,recent,,,no data,,,no data
+North Macedonia,MKD,Europe,Europe & Central Asia,18.5,2025,recent,86.3,2025,recent,98.7,2002,old (before 2015),0.99,2002,old (before 2015)
+Norway,NOR,Europe,Europe & Central Asia,6.0,2025,recent,80.8,2025,recent,,,no data,,,no data
+Poland,POL,Europe,Europe & Central Asia,10.5,2025,recent,91.8,2025,recent,99.8,1978,old (before 2015),1.0,1978,old (before 2015)
+Portugal,PRT,Europe,Europe & Central Asia,7.8,2025,recent,83.1,2025,recent,99.4,2011,old (before 2015),1.0,2011,old (before 2015)
+Romania,ROU,Europe,Europe & Central Asia,17.1,2025,recent,81.9,2025,recent,99.9,2021,recent,1.0,2021,recent
+Russian Federation,RUS,Europe,Europe & Central Asia,11.8,2025,recent,91.4,2025,recent,99.9,2021,recent,1.0,2021,recent
+San Marino,SMR,Europe,Europe & Central Asia,,,no data,,,no data,100.0,2022,recent,1.0,2022,recent
+Serbia,SRB,Europe,Europe & Central Asia,12.7,2025,recent,82.8,2025,recent,99.7,2022,recent,1.0,2022,recent
+Slovak Republic,SVK,Europe,Europe & Central Asia,8.8,2025,recent,93.3,2025,recent,,,no data,,,no data
+Slovenia,SVN,Europe,Europe & Central Asia,7.1,2025,recent,93.2,2025,recent,99.8,1991,old (before 2015),1.0,1991,old (before 2015)
+Spain,ESP,Europe,Europe & Central Asia,10.2,2025,recent,74.8,2025,recent,99.7,2021,recent,1.0,2021,recent
+Sweden,SWE,Europe,Europe & Central Asia,5.6,2025,recent,89.1,2025,recent,,,no data,,,no data
+Switzerland,CHE,Europe,Europe & Central Asia,7.8,2025,recent,93.0,2025,recent,,,no data,,,no data
+Ukraine,UKR,Europe,Europe & Central Asia,17.4,2021,recent,97.2,2025,recent,99.8,2001,old (before 2015),1.0,2001,old (before 2015)
+United Kingdom,GBR,Europe,Europe & Central Asia,14.3,2025,recent,90.3,2025,recent,,,no data,,,no data

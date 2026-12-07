@@ -1,0 +1,55 @@
+country,iso3,un_subregion,wb_region,youth_pop_15_24_2025,youth_literacy_pct,youth_literacy_pct_year,literacy_status,illiterate_youth_count,youth_literacy_gpi,youth_literacy_gpi_year,literacy_gpi_status,neet_pct,neet_pct_year,neet_status,neet_youth_count,upsec_completion_year,upsec_completion_pct,upsec_status
+Algeria,DZA,Northern Africa,Middle East & North Africa,6826446,93.8,2008,old (before 2015),423240,0.96,2008,old (before 2015),19.7,2025.0,recent,1344810.0,2025,50.7,recent
+Angola,AGO,Middle Africa,Sub-Saharan Africa,7552316,80.7,2023,recent,1457597,0.84,2023,recent,24.8,2025.0,recent,1872974.0,2025,24.4,recent
+Benin,BEN,Western Africa,Sub-Saharan Africa,2915308,71.2,2022,recent,839609,0.91,2022,recent,14.4,2025.0,recent,419804.0,2025,18.3,recent
+Botswana,BWA,Southern Africa,Sub-Saharan Africa,489124,94.0,2003,old (before 2015),29347,1.04,2003,old (before 2015),38.1,2025.0,recent,186356.0,2025,65.4,recent
+Burkina Faso,BFA,Western Africa,Sub-Saharan Africa,5050539,62.8,2022,recent,1878801,0.93,2022,recent,24.9,2025.0,recent,1257584.0,2025,16.0,recent
+Burundi,BDI,Eastern Africa,Sub-Saharan Africa,2956501,88.4,2020,recent,342954,1.0,2020,recent,12.8,2025.0,recent,378432.0,2025,10.2,recent
+Cabo Verde,CPV,Western Africa,Sub-Saharan Africa,91624,98.3,2024,recent,1558,1.0,2024,recent,28.2,2025.0,recent,25838.0,,,no data
+Cameroon,CMR,Middle Africa,Sub-Saharan Africa,5950840,81.9,2018,recent,1077102,0.87,2018,recent,23.2,2025.0,recent,1380595.0,2025,22.7,recent
+Central African Republic,CAF,Middle Africa,Sub-Saharan Africa,1238052,50.6,2019,recent,611598,0.57,2019,recent,29.9,2025.0,recent,370178.0,2025,5.6,recent
+Chad,TCD,Middle Africa,Sub-Saharan Africa,4159561,45.1,2019,recent,2283599,0.59,2019,recent,37.7,2025.0,recent,1568154.0,2025,6.6,recent
+Comoros,COM,Eastern Africa,Sub-Saharan Africa,169156,90.8,2021,recent,15562,1.18,2022,recent,21.3,2025.0,recent,36030.0,2025,35.9,recent
+Congo,COG,Middle Africa,Sub-Saharan Africa,1268338,78.6,2005,old (before 2015),271424,0.8,2005,old (before 2015),29.4,2025.0,recent,372891.0,2025,32.0,recent
+Côte d'Ivoire,CIV,Western Africa,Sub-Saharan Africa,6446102,66.8,2021,recent,2140106,0.77,2021,recent,19.1,2025.0,recent,1231205.0,2025,16.9,recent
+Democratic Republic of the Congo,COD,Middle Africa,Sub-Saharan Africa,21558858,77.9,2023,recent,4764508,0.78,2023,recent,30.1,2025.0,recent,6489216.0,2025,26.4,recent
+Djibouti,DJI,Eastern Africa,Middle East & North Africa,231354,79.6,2017,recent,47196,0.88,2017,recent,50.0,2025.0,recent,115677.0,2025,35.1,recent
+Egypt,EGY,Northern Africa,Middle East & North Africa,20925816,95.2,2022,recent,1004439,0.99,2022,recent,24.8,2025.0,recent,5189602.0,2025,88.2,recent
+Equatorial Guinea,GNQ,Middle Africa,Sub-Saharan Africa,342680,97.1,2000,old (before 2015),9938,0.99,2000,old (before 2015),25.1,2025.0,recent,86013.0,2025,9.0,recent
+Eritrea,ERI,Eastern Africa,Sub-Saharan Africa,803768,87.0,2008,old (before 2015),104490,0.9,2008,old (before 2015),25.8,2025.0,recent,207372.0,,,no data
+Eswatini,SWZ,Southern Africa,Sub-Saharan Africa,249566,98.7,2022,recent,3244,1.0,2022,recent,36.7,2025.0,recent,91591.0,2025,37.7,recent
+Ethiopia,ETH,Eastern Africa,Sub-Saharan Africa,28427718,84.7,2022,recent,4349441,0.92,2022,recent,17.2,2025.0,recent,4889567.0,2025,15.4,recent
+Gabon,GAB,Middle Africa,Sub-Saharan Africa,458738,94.0,2021,recent,27524,0.98,2021,recent,29.4,2025.0,recent,134869.0,2025,22.8,recent
+Gambia,GMB,Western Africa,Sub-Saharan Africa,577157,67.5,2021,recent,187576,0.87,2021,recent,39.8,2025.0,recent,229708.0,2025,34.0,recent
+Ghana,GHA,Western Africa,Sub-Saharan Africa,6753056,91.5,2021,recent,574010,0.92,2022,recent,27.5,2025.0,recent,1857090.0,2025,47.2,recent
+Guinea,GIN,Western Africa,Sub-Saharan Africa,3057778,53.9,2018,recent,1409636,0.62,2018,recent,33.9,2025.0,recent,1036587.0,2025,25.0,recent
+Guinea-Bissau,GNB,Western Africa,Sub-Saharan Africa,458308,82.2,2022,recent,81579,0.91,2022,recent,13.6,2025.0,recent,62330.0,2025,12.7,recent
+Kenya,KEN,Eastern Africa,Sub-Saharan Africa,12378482,93.2,2014,old (before 2015),841737,0.98,2022,recent,19.5,2025.0,recent,2413804.0,2025,41.6,recent
+Lesotho,LSO,Southern Africa,Sub-Saharan Africa,469156,96.5,2024,recent,16420,1.05,2024,recent,38.1,2025.0,recent,178748.0,2025,28.4,recent
+Liberia,LBR,Western Africa,Sub-Saharan Africa,1203360,75.1,2013,old (before 2015),299637,0.83,2019,recent,14.8,2025.0,recent,178097.0,2025,14.2,recent
+Libya,LBY,Northern Africa,Middle East & North Africa,1308324,89.3,1984,old (before 2015),139991,0.82,1984,old (before 2015),30.5,2025.0,recent,399039.0,,,no data
+Madagascar,MDG,Eastern Africa,Sub-Saharan Africa,6576006,82.4,2021,recent,1157377,1.0,2021,recent,24.4,2025.0,recent,1604545.0,2025,14.6,recent
+Malawi,MWI,Eastern Africa,Sub-Saharan Africa,4836152,80.7,2020,recent,933377,0.99,2020,recent,21.8,2025.0,recent,1054281.0,2025,18.1,recent
+Mali,MLI,Western Africa,Sub-Saharan Africa,5185788,50.3,2024,recent,2577337,0.75,2024,recent,27.2,2025.0,recent,1410534.0,2025,11.3,recent
+Mauritania,MRT,Western Africa,Sub-Saharan Africa,1058675,70.9,2020,recent,308074,0.89,2020,recent,36.7,2025.0,recent,388534.0,2025,23.0,recent
+Mauritius,MUS,Eastern Africa,Sub-Saharan Africa,173926,99.8,2023,recent,348,1.0,2023,recent,17.5,2025.0,recent,30437.0,2025,56.0,recent
+Morocco,MAR,Northern Africa,Middle East & North Africa,6199138,89.1,2014,old (before 2015),675706,0.92,2014,old (before 2015),32.6,2025.0,recent,2020919.0,2025,27.0,recent
+Mozambique,MOZ,Eastern Africa,Sub-Saharan Africa,7207328,71.4,2022,recent,2061296,0.83,2022,recent,19.3,2025.0,recent,1391014.0,2025,8.6,recent
+Namibia,NAM,Southern Africa,Sub-Saharan Africa,549618,92.1,2023,recent,43420,1.03,2023,recent,30.7,2025.0,recent,168733.0,2025,37.6,recent
+Niger,NER,Western Africa,Sub-Saharan Africa,5762526,53.9,2022,recent,2656524,0.7,2022,recent,16.1,2025.0,recent,927767.0,2025,5.0,recent
+Nigeria,NGA,Western Africa,Sub-Saharan Africa,49656800,81.4,2024,recent,9236165,1.0,2024,recent,13.5,2025.0,recent,6703668.0,2025,57.8,recent
+Rwanda,RWA,Eastern Africa,Sub-Saharan Africa,3021347,90.0,2022,recent,302135,1.05,2022,recent,26.0,2025.0,recent,785550.0,2025,22.7,recent
+Sao Tome and Principe,STP,Middle Africa,Sub-Saharan Africa,51014,95.5,2019,recent,2296,0.99,2019,recent,50.4,2025.0,recent,25711.0,2025,55.1,recent
+Senegal,SEN,Western Africa,Sub-Saharan Africa,3909257,67.4,2023,recent,1274418,0.95,2023,recent,35.3,2025.0,recent,1379968.0,2025,16.2,recent
+Seychelles,SYC,Eastern Africa,Sub-Saharan Africa,16766,99.0,2010,old (before 2015),168,1.01,2010,old (before 2015),,,no data,,,,no data
+Sierra Leone,SLE,Western Africa,Sub-Saharan Africa,1817958,73.0,2019,recent,490849,0.87,2019,recent,30.8,2025.0,recent,559931.0,2025,13.3,recent
+Somalia,SOM,Eastern Africa,Sub-Saharan Africa,3857566,70.7,2022,recent,1130267,0.85,2022,recent,43.6,2025.0,recent,1681899.0,2025,8.8,recent
+South Africa,ZAF,Southern Africa,Sub-Saharan Africa,10568574,97.2,2024,recent,295920,1.02,2024,recent,34.7,2025.0,recent,3667295.0,2025,54.1,recent
+South Sudan,SSD,Eastern Africa,Sub-Saharan Africa,2844924,36.7,2008,old (before 2015),1800837,0.67,2008,old (before 2015),34.1,2023.0,recent,970119.0,2025,2.1,recent
+Sudan,SDN,Northern Africa,Sub-Saharan Africa,10390198,65.8,2008,old (before 2015),3553448,0.91,2008,old (before 2015),46.5,2022.0,recent,4831442.0,2025,33.6,recent
+Togo,TGO,Western Africa,Sub-Saharan Africa,1910900,90.4,2022,recent,183446,0.94,2022,recent,13.1,2025.0,recent,250328.0,2025,22.1,recent
+Tunisia,TUN,Northern Africa,Middle East & North Africa,1716179,98.2,2023,recent,30891,1.0,2023,recent,22.9,2025.0,recent,393005.0,2025,48.5,recent
+Uganda,UGA,Eastern Africa,Sub-Saharan Africa,11043184,85.2,2024,recent,1634391,1.02,2024,recent,13.3,2025.0,recent,1468743.0,2025,17.8,recent
+United Republic of Tanzania,TZA,Eastern Africa,Sub-Saharan Africa,14209874,87.1,2022,recent,1833074,0.96,2022,recent,11.1,2025.0,recent,1577296.0,2025,8.7,recent
+Zambia,ZMB,Eastern Africa,Sub-Saharan Africa,4545451,77.7,2024,recent,1013636,0.96,2024,recent,29.1,2025.0,recent,1322726.0,2025,28.0,recent
+Zimbabwe,ZWE,Eastern Africa,Sub-Saharan Africa,3614667,92.5,2019,recent,271100,1.04,2019,recent,30.1,2025.0,recent,1088015.0,2025,8.2,recent
